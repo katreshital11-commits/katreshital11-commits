@@ -1,16 +1,50 @@
-# Shital Katre | AI Automation & Backend Architect
-An experienced, async-first software architect specializing in production-grade Agentic AI pipelines, high-concurrency event loops, and distributed backend stability. I bypass traditional vetting loops by shipping clean, merge-ready pull requests directly to production repositories.
+# Sheetal Katre | Founder at OmniEngine AI Studio
 
-### 🛠 Core Technical Stack
-* **AI & Orchestration:** n8n, LangChain, Tool Calling, MCP (Model Context Protocol) registries, Agentic Workflows.
-* **Backend Frameworks:** Python, TypeScript/Node.js, RESTful API Design, Hexagonal/Modular Architectures.
-* **Database & Concurrency:** Redis Distributed Locks, Atomic Idempotency Gates, PostgreSQL, SQLite.
-* **Infrastructure:** Docker Containerization, Git Workflows, GCP, Serverless Deployments.
+AI Automation Engineer focused on building reliable automation systems, AI agents, backend integrations, and workflow solutions.
 
-### 🚀 Production Proofs & Recent Contributions
-* **OpenKyrozen Framework (PR #271):** Hardened the Gemini client runner translation boundary layer by engineering strict `json.dumps()` payload schema validations for tool/function execution response parts, resolving deep HTTP 400 continuation failures.
-* **High-Concurrency Webhook Engine:** Built an active production n8n automation network processing unstructured payloads with strict JSON schema validation, automatic replay guard protocols, and zero packet amnesia.
+I work on automation reliability, API integrations, event processing, and backend systems with an emphasis on validation, duplicate prevention, and error handling.
 
----
-📫 **Contact for Async Contract Work / Paid Trials:** katreshital11@gmail.com | +91 7049869870
-*"I let my git commits do the talking. Open for async tasks, code-only trials, and milestone-based remote collaboration."*
+## Technical Skills
+
+- **AI & Automation:** n8n, AI Agents, LLM Integrations, LangChain, RAG
+- **Backend Development:** Python, FastAPI, Node.js, REST APIs
+- **API Integration:** Webhooks, API Integrations, Tool Calling
+- **Databases:** PostgreSQL, MySQL, MongoDB, Redis, SQL
+- **Reliability Engineering:** Idempotency, Duplicate Detection, Input Validation, Error Handling
+- **Infrastructure:** Docker, Git, GitHub
+
+## Featured Project: Automation Reliability Demo
+
+Built a technical portfolio project using n8n, Python FastAPI, and PostgreSQL.
+
+### Key Capabilities
+- Webhook request validation
+- Database-backed idempotent event processing
+- Duplicate request prevention
+- Conflicting payload detection using HTTP 409
+- Concurrent request testing
+- Execution metrics and operational monitoring
+
+### Test Results
+- 100 concurrent requests with the same Event ID
+- 1 request processed
+- 99 duplicate requests identified
+- Conflicting payload rejected with HTTP 409
+
+This is a controlled technical portfolio demonstration, not a client production deployment.
+
+**GitHub Repository:**  
+https://github.com/katreshital11-commits/ai-n8n-automation
+
+## OpenKyrozen Contribution
+
+Contributed to the OpenKyrozen project through PR #271, focused on Gemini client runner payload validation.
+
+## About OmniEngine AI Studio
+
+OmniEngine AI Studio builds AI-powered automation solutions, intelligent workflows, AI agents, and business integrations.
+
+**Website:** https://omniengineaistudio.com  
+**Email:** contact@omniengineaistudio.com
+
+*Intelligent Systems. Engineered for Business.*
