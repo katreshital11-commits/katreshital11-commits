@@ -1,50 +1,72 @@
-# Sheetal Katre | Founder at OmniEngine AI Studio
+# Sheetal Katre
+### Founder, OmniEngine AI Studio | AI Automation & Business Workflow Solutions
 
-AI Automation Engineer focused on building reliable automation systems, AI agents, backend integrations, and workflow solutions.
+I help businesses reduce manual work and manage enquiries more consistently through practical AI-powered workflows and business integrations.
 
-I work on automation reliability, API integrations, event processing, and backend systems with an emphasis on validation, duplicate prevention, and error handling.
+**OmniEngine AI Studio** focuses on connecting the tools businesses already use and turning repetitive processes into clear, manageable workflows.
 
-## Technical Skills
+[🌐 Website](https://www.omniengineaistudio.com/) · [📩 Contact](mailto:contact@omniengineaistudio.com) · [💼 LinkedIn](https://www.linkedin.com/)
 
-- **AI & Automation:** n8n, AI Agents, LLM Integrations, LangChain, RAG
-- **Backend Development:** Python, FastAPI, Node.js, REST APIs
-- **API Integration:** Webhooks, API Integrations, Tool Calling
-- **Databases:** PostgreSQL, MySQL, MongoDB, Redis, SQL
-- **Reliability Engineering:** Idempotency, Duplicate Detection, Input Validation, Error Handling
-- **Infrastructure:** Docker, Git, GitHub
+---
 
-## Featured Project: Automation Reliability Demo
+## Business problems we work on
 
-Built a technical portfolio project using n8n, Python FastAPI, and PostgreSQL.
+- **Lead capture & management** — bring enquiries into an organized workflow.
+- **WhatsApp enquiry workflows** — structure incoming messages and support timely replies.
+- **CRM & Google Sheets integrations** — keep lead information organized across business tools.
+- **Appointment coordination** — streamline enquiry-to-appointment steps.
+- **AI-assisted enquiry handling** — classify requests, summarize requirements, and prepare helpful responses.
+- **Workflow reliability** — validate incoming events and reduce duplicate processing.
 
-### Key Capabilities
-- Webhook request validation
-- Database-backed idempotent event processing
-- Duplicate request prevention
-- Conflicting payload detection using HTTP 409
-- Concurrent request testing
-- Execution metrics and operational monitoring
+## Solution areas
 
-### Test Results
-- 100 concurrent requests with the same Event ID
-- 1 request processed
-- 99 duplicate requests identified
-- Conflicting payload rejected with HTTP 409
+These are the types of business workflows OmniEngine AI Studio works on:
 
-This is a controlled technical portfolio demonstration, not a client production deployment.
+| Business need | Workflow approach |
+|---|---|
+| Enquiries arrive from different channels | Capture and organize lead details |
+| Follow-ups are handled manually | Create structured follow-up workflows |
+| Lead information is scattered | Connect forms, Sheets, and CRM tools |
+| Customers need quick responses | Use AI-assisted message handling with human handoff where needed |
+| Teams coordinate appointments manually | Connect enquiry details with appointment steps |
 
-**GitHub Repository:**  
-https://github.com/katreshital11-commits/ai-n8n-automation
+Every implementation is scoped around the client's tools, process, consent requirements, and operational needs.
 
-## OpenKyrozen Contribution
+## Selected implementation work
 
-Contributed to the OpenKyrozen project through PR #271, focused on Gemini client runner payload validation.
+### Inbound AI Lead Management
+A workflow implementation in this repository covering:
+- Incoming WhatsApp webhook handling
+- Message normalization and AI-assisted enquiry understanding
+- Lead detail preparation for Google Sheets
+- WhatsApp response and internal email notification steps
 
-## About OmniEngine AI Studio
+[View the automation repository](https://github.com/katreshital11-commits/ai-n8n-automation)
 
-OmniEngine AI Studio builds AI-powered automation solutions, intelligent workflows, AI agents, and business integrations.
+### Event Processing & Reliability
+A technical implementation exploring webhook validation, idempotent event processing, duplicate request handling, and conflict detection using a backend and database.
 
-**Website:** https://omniengineaistudio.com  
-**Email:** contact@omniengineaistudio.com
+The repository documents the implementation and its test approach. It is not represented as a paid client deployment.
 
-*Intelligent Systems. Engineered for Business.*
+### Open-source contribution
+Contributed to [OpenKyrozen PR #271](https://github.com/OpenKyrozen/OpenKyrozen/pull/271), focused on Gemini client runner payload validation.
+
+## How we work with businesses
+
+1. Understand the existing process and the business problem.
+2. Agree on a small, clearly defined workflow and success criteria.
+3. Connect the required tools and configure the automation.
+4. Test with agreed scenarios and review the results.
+5. Hand over the workflow with usage notes and next-step recommendations.
+
+We do not assume every business needs the same system. Scope, integrations, and deployment requirements are confirmed before implementation.
+
+## Let's discuss a workflow
+
+If your business is handling enquiries, follow-ups, CRM updates, or repetitive operations manually, let's explore whether a focused automation can help.
+
+- **Website:** https://www.omniengineaistudio.com/
+- **Email:** contact@omniengineaistudio.com
+- **WhatsApp:** +91 74156 55602
+
+*OmniEngine AI Studio — Intelligent Systems. Engineered for Business.*
