@@ -5,7 +5,7 @@ I help businesses reduce manual work and manage enquiries more consistently thro
 
 **OmniEngine AI Studio** focuses on connecting the tools businesses already use and turning repetitive processes into clear, manageable workflows.
 
-[🌐 Website](https://www.omniengineaistudio.com/) · [📩 Contact](mailto:contact@omniengineaistudio.com) · [💼 LinkedIn](https://www.linkedin.com/)
+[🌐 Website](https://www.omniengineaistudio.com/) · [📩 Contact](mailto:contact@omniengineaistudio.com)
 
 ---
 
