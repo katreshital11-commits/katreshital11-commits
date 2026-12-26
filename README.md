@@ -1,13 +1,22 @@
 # Sheetal Katre
-### Founder, OmniEngine AI Studio | AI Automation & Business Workflow Solutions
+### Founder, OmniEngine AI Studio | AI-Powered Business Automation | Lead Management | Voice AI | Intelligent Business Systems
 
-I help businesses reduce manual work and manage enquiries more consistently through practical AI-powered workflows and business integrations.
+I help businesses reduce repetitive manual work and manage enquiries more consistently through practical AI-powered workflows, lead-management systems, Voice AI, and business integrations.
 
-**OmniEngine AI Studio** focuses on connecting the tools businesses already use and turning repetitive processes into clear, manageable workflows.
+**OmniEngine AI Studio** connects the tools businesses already use and turns repetitive processes into clear, manageable workflows.
 
 [🌐 Website](https://www.omniengineaistudio.com/) · [📩 Contact](mailto:contact@omniengineaistudio.com)
 
 ---
+
+## Featured project — OmniOps Business Operations Hub
+
+**OmniOps** is an AI-ready business operations reference implementation that demonstrates authenticated lead intake, duplicate-request protection, transparent lead prioritisation, lifecycle tracking, audit events, and an operational dashboard.
+
+- [Explore OmniOps source code and setup guide](https://github.com/katreshital11-commits/ai-n8n-automation/tree/main/flagship-omniops)
+- [View the main automation repository](https://github.com/katreshital11-commits/ai-n8n-automation)
+
+**Project status:** Local working reference implementation. It is not represented as a live customer deployment or production SaaS product.
 
 ## Business problems we work on
 
@@ -35,6 +44,7 @@ Every implementation is scoped around the client's tools, process, consent requi
 ## Selected implementation work
 
 ### Inbound AI Lead Management
+
 A workflow implementation in this repository covering:
 - Incoming WhatsApp webhook handling
 - Message normalization and AI-assisted enquiry understanding
@@ -44,11 +54,13 @@ A workflow implementation in this repository covering:
 [View the automation repository](https://github.com/katreshital11-commits/ai-n8n-automation)
 
 ### Event Processing & Reliability
+
 A technical implementation exploring webhook validation, idempotent event processing, duplicate request handling, and conflict detection using a backend and database.
 
 The repository documents the implementation and its test approach. It is not represented as a paid client deployment.
 
 ### Open-source contribution
+
 Contributed to [OpenKyrozen PR #271](https://github.com/OpenKyrozen/OpenKyrozen/pull/271), focused on Gemini client runner payload validation.
 
 ## How we work with businesses
